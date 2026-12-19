@@ -1,4 +1,4 @@
-# micro_bec
+# openBEC
 
 A small step-down BEC, copied matek micro BEC 6-30V as best I could for quadcopters
 
